@@ -22,4 +22,5 @@ To-date (6/10-6/12)
 * Eugene is Team Lead.
 * Wire Frame presentations and vote.
 * Discord channel created.
+* Use cases presented.
 
