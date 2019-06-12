@@ -2,7 +2,7 @@
 
 * Parth: Wireframes designed
 * James: Superbadge complete
-* Dwayne: 
+* Dwayne: PD1 study.
 * Caleb: voted on wireframe design. Portfolio. Focusonforce.
 * Josh: Mock up vote.  ERD discussion.  PD1 study.  Superbadge.
 * Eli: Superbadge. vote.
