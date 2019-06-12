@@ -24,3 +24,4 @@ To-date (6/10-6/12)
 * Discord channel created.
 * Use cases presented.
 
+Note: decisions on design: Contact page, Track page, Assessment page, Interview page.
