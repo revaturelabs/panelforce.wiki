@@ -30,4 +30,5 @@ Note: decisions on design: Contact page, Track page, Assessment page, Interview 
 Pass / Fail Panel.
 Proficient in communication (check box)
 Proficient in technology (check box)
-Fail one still has a chance to pass.
+Fail one still has a chance to pass.  Still no official data model but dev data model
+in place.
