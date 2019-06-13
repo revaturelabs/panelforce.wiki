@@ -27,10 +27,7 @@ To-date (6/10-6/12)
 Note: decisions on design: Contact page, Track page, Assessment page, Interview page.
 
 **## 6/13**
-Quinn-Donnelly in General standup.
-Eugene explains current ERD and dev plan.
-
 Pass / Fail Panel.
-Proficient in communication
-Proficient in technology
+Proficient in communication (check box)
+Proficient in technology (check box)
 Fail one still has a chance to pass.
