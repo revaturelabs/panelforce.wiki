@@ -27,5 +27,10 @@ To-date (6/10-6/12)
 Note: decisions on design: Contact page, Track page, Assessment page, Interview page.
 
 **## 6/13**
-Quinn in General standup.
+Quinn-Donnelly in General standup.
 Eugene explains current ERD and dev plan.
+
+Pass / Fail Panel.
+Proficient in communication
+Proficient in technology
+Fail one still has a chance to pass.
