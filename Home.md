@@ -31,4 +31,4 @@ Pass / Fail Panel.
 Proficient in communication (check box)
 Proficient in technology (check box)
 Fail one still has a chance to pass.  Still no official data model but dev data model
-in place.
+in place.  Expecting actual development to begin currently.
