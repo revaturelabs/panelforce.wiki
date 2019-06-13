@@ -25,3 +25,7 @@ To-date (6/10-6/12)
 * Use cases presented.
 
 Note: decisions on design: Contact page, Track page, Assessment page, Interview page.
+
+**## 6/13**
+Quinn in General standup.
+Eugene explains current ERD and dev plan.
