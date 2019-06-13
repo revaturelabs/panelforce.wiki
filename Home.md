@@ -27,8 +27,10 @@ To-date (6/10-6/12)
 Note: decisions on design: Contact page, Track page, Assessment page, Interview page.
 
 **## 6/13**
-Pass / Fail Panel.
-Proficient in communication (check box)
-Proficient in technology (check box)
-Fail one still has a chance to pass.  Still no official data model but dev data model
+Analysis of requirements.
+* Pass / Fail Panel.
+* Proficient in communication (check box)
+* Proficient in technology (check box)
+* Fail one still has a chance to pass.  Still no official data model but dev data model
 in place.  Expecting actual development to begin currently.
+* **Renaming of four main windows.**
