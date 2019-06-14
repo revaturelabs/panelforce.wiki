@@ -26,29 +26,24 @@
 * Eugene: clear idea of components to create. needs to assign tasks.
 * Eli: studied. setup devhub.  unlocked badge.
 
-**## 6/4**
+**## 6/14**
 
-edit...
-Design has not started.  All issues still in planning.
+Development has not yet started.  Issues moved from Ideas to Backlog.
 
-* Eugene: we have 9 components.  Every person develops one component.  There will be
-     no issues integrating.  Believes all development can be done in two days.  We 
-     spent three days on planning.  Record results of panel has values.  6 is visualization
-     1 is ability to create score matrix, etc.  Add-on feature is 'Time-stamp'.
-* Eugene: file structure.  Uploaded package, empty files, needs to assign tasks.
+* Eugene: plan: file structure.  Uploaded package, empty files, needs to assign tasks.
 * Parth: spent a lot of time designing.  Should be able to finish project 3 with add-on 
      functionality.
 * James: learned functionality of each component.
 * Dwayne: visualizations have helped (white boards).
-* Cody: excited about starting work.  Design is pretty simple but took too long to design.
+* Cody: excited about starting work.  Design is pretty simple but took too long.
 * Caleb: fell asleep smiling last night.  Excited about project 3.  Wants experience with 
      Lightning.
-* Josh: Like to be in the team.  Ready to see integration.
+* Josh: Likes to be in the team.  Ready to see integration.
 * Glory: First time working on projects.  Learns and grows more on every project.
      Project 3 is compact and everyone is working together.  Excited about it.
 * Eugene: not experienced but is excited about project 3.
 * Eli: likes in depth learning of project 3 concepts.
-* Harvey: people like dev so neglect planning.  Was pushing team to dev.  It's easy to
+* Harvey: people like development so they neglect planning.  Was pushing team to development.  It's easy to
      want perfect.  Doesn't think planning was too long.  Seven use cases.  Most are
      easy.  Email to trainer is easy.  Other tasks easy.  Project should be finished on
      Tuesday.  That includes testing.  Now we have 3 extra days of development.
