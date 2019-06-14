@@ -46,3 +46,10 @@ in place.  Expecting actual development to begin currently.
 * Basic design of each window including buttons and flow logic.
 
 **## 6/14**
+
+We have 9 **components**.
+Every person develops one component.  There will be no issues integrating.
+Eugene (Team Lead) believes all development can be done in two days.  We 
+spent three days on planning.
+
+Add-ons like 'Time-stamp' (not recording time) should be doable.
