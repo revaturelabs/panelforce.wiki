@@ -43,5 +43,6 @@ Analysis of requirements.
 * Fail one still has a chance to pass.  Still no official data model but dev data model
 in place.  Expecting actual development to begin currently.
 * **Renaming of four main windows.**
+* Basic design of each window including buttons and flow logic.
 
 **## 6/14**
