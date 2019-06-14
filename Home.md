@@ -16,6 +16,15 @@ Data model will be presented on Friday.
 10. Record Type = Panel
 11. Name objects PH__ implies 'place holder' until data model is in.
 
+MISC
+1. One User (Interviewer).
+2. Average number of panels associates have to take to pass.
+3. Names: Panel Builder, Panel Interview.
+4. History of panels with the latest panel on top.
+5. Code freeze 6/24.
+
+***
+
 **## Standup Notes:**
 To-date (6/10-6/12)
 * Two meetings with Project manager laying out specifications and requirements.
@@ -34,3 +43,5 @@ Analysis of requirements.
 * Fail one still has a chance to pass.  Still no official data model but dev data model
 in place.  Expecting actual development to begin currently.
 * **Renaming of four main windows.**
+
+**## 6/14**
