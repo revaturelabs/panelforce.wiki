@@ -48,3 +48,18 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
      easy.  Email to trainer is easy.  Other tasks easy.  Project should be finished on
      Tuesday.  That includes testing.  Now we have 3 extra days of development.
 
+
+**## 6/17**
+Eugene: What was accomplished over the weekend.  What challenges exist.
+James: Did work on InterviewMain.  Hoping to finish by Tuesday.
+Dwayne: Category creation.  Is having trouble with a button.  Overcame challenge by getting a button to work.
+        Will help Eli who has the same challenge.  Will finish by tomorrow.
+Cody: Worked on categories with Josh.  No challenge.  Will complete by Tuesday depending on.
+Caleb: studied for exam.  Took exam.  Worked on presentation.  For project 3 watched youtubes on how-to.
+       Created component and setup org.  Will finish in a day or two.
+Josh: Dynamically adding categories.  Challenge is getting the right styling from SLDS.  Tried Renderer as provided
+      in the component bundle.  Still doesn't have editable field.  Guessing will finish on Wednesday.
+Eli: worked on Track and contact autopopulate.  Not successful.  Will get help from Eugene.
+Glory:  was able to move things around.  Could not style individual component.  Studied for exam.
+Eugene: Almost done.  No challenge.  Had the easiest one.  Will finish by today.  
+Harvey: Panels today.  No date for interviews.  Mock interviews today.  Presentations before lunch.
