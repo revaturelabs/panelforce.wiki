@@ -26,7 +26,7 @@ MISC
 ***
 
 **## Standup Notes:**
-To-date (6/10-6/12)
+To-date
 * Two meetings with Project manager laying out specifications and requirements.
 * Eugene is Team Lead.
 * Wire Frame presentations and vote.
@@ -35,7 +35,6 @@ To-date (6/10-6/12)
 
 Note: decisions on design: Contact page, Track page, Assessment page, Interview page.
 
-**## 6/13**
 Analysis of requirements.
 * Pass / Fail Panel.
 * Proficient in communication (check box)
@@ -45,7 +44,6 @@ in place.  Expecting actual development to begin currently.
 * **Renaming of four main windows.**
 * Basic design of each window including buttons and flow logic.
 
-**## 6/14**
 
 We have 9 **components**.
 Every person develops one component.  There will be no issues integrating.
