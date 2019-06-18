@@ -63,3 +63,15 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 * Glory:  was able to move things around.  Could not style individual component.  Studied for exam.
 * Eugene: Almost done.  No challenge.  Had the easiest one.  Will finish by today.  
 * Harvey: Panels today.  No date for interviews.  Mock interviews today.  Presentations before lunch.
+
+
+**## 6/18**
+* Eugene: Everyone must finish by today.  What was done yesterday?  What did we learn?
+* Parth: challenge implementing logic (adding up scores) and making it dynamic.  Should be done by today.  Will polish and improve.  Will add functionality.  Learned that there's a lot of built-in functionality.  
+* James: mapped out button logic.  Implementing and committing to main org.
+* Dwayne: Got everything to work.  Working on validation.  Category entered must equal 100 anything else throws an error.  Challenge pushing to save database.  Learning about Lightning components.
+* Cody: Helped Caleb with his component.  Modified his own component layout.  Added an Apex controller.
+* Caleb: Researched 2 models (Aura, LWC).  Started doing the layout for his component.  Went through standard components online.  Learned about Aura component.  (Eugene says we should Aura and LWC is lightweight.  You can use LWC on Visualforce).  
+* Josh: figured out a better way to populate more dynamically.  Got it to work.  Swapped out icon images to use standard.  Using JavaScript and helper function to query line item assessment.  Learned that using JavaScript to query was not working in the handler.  So called Apex from JavaScript and that worked without having to press the button.
+* Glory:  Learned how to use confirmation box (Lightning) and improved the buttons.  Redigned his UI.  Thanks to Eugene was able to do the redesigning.  Worked on a button and 'pause' works (changes colors.  Generating time stamps.  Is currently working on getting difference in time-stamps.  Studied Focus On Force for PD1.
+* Eugene: whiteboard contains names of events so use those names.  That's all we need to know.  It's important to know what every major class does (like a CSS class).  If you don't know research.
