@@ -75,3 +75,19 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 * Josh: figured out a better way to populate more dynamically.  Got it to work.  Swapped out icon images to use standard.  Using JavaScript and helper function to query line item assessment.  Learned that using JavaScript to query was not working in the handler.  So called Apex from JavaScript and that worked without having to press the button.
 * Glory:  Learned how to use confirmation box (Lightning) and improved the buttons.  Redigned his UI.  Thanks to Eugene was able to do the redesigning.  Worked on a button and 'pause' works (changes colors.  Generating time stamps.  Is currently working on getting difference in time-stamps.  Studied Focus On Force for PD1.
 * Eugene: whiteboard contains names of events so use those names.  That's all we need to know.  It's important to know what every major class does (like a CSS class).  If you don't know research.
+
+**## 6/19**
+
+* Harvey: All was supposed to be done by last night.
+* Eugene wants to know what's new and any challenges.
+* Parth: finished handler and a helper method.  Needs to make sure the right categories are called.  That was his challenge.
+* James: able to switch between categories.  Needs to integrate with other components. 80% done.
+* Dwayne: challenge was categories.  Needs to add ability to see score and # of categories. 80% done.
+* Cody: 90% done.  Implemented Apex class and populates a component with Track as well as candidate.  Will finish today.  Challenge was getting his SOQL to work.
+* Caleb: Did research on how to JavaScript with different elements on page.  GetElement by Id. component.find.  He can finish in a couple of hours.  60-70% done.
+* Josh: done with autopopulation.  Was able to filter categories.  Did buttons for pass/fail.  Needs to swap labels to editable.  Needs to test event.  Doing onChange functionality within search.
+* Eli: Needs help populating Track name and dereferencing Contact Id.
+* Glory: created an object called timestamp.  There he stores the time stamp.  Got help from Cody to connect Apex to JavaScript.  Still has logic to implement.  Needs to finish connecting JavaScript to Salesforce.  Needs milliseconds in Salesforce.  Still needs pause and other buttons.
+* Eugene: almost everyone got help.  If you need help tell Eugene.  Wants to combine elements together.  Thinks that finished percentages are overestimated.  He thinks functionality is really close to 40% done.  Thinks all will be done by tomorrow.  Wants to know when we'll get the data model.  
+* Harvey says we have till Monday. 
+* Quinn is finished with his batch.  Catching up.  Was told data model coming soon.  Using SLDS should be enough but more styling requirements may come.  App will be used internally only.  Testing will start Thursday.
