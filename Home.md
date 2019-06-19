@@ -53,18 +53,3 @@ spent three days on planning.
 Add-ons like 'Time-stamp' (not recording time) should be doable.
 
 
-6/19
-
-all was supposed to be done.
-* Eugene wants to know what's new
-* Parth: finished handler and a helper method.  Needs to make sure the right categories are called.  That was his challenge.
-* James: able to switch between categories.  Needs to integrate with other components. 80% done.
-* Dwayne: challenge was categories.  Needs to add ability to see score and # of categories. 80% done.
-* Cody: 90% done.  Implemented Apex class and populates a component with Track as well as candidate.  Will finish today.  Challenge was getting his SOQL to work.
-* Caleb: Did research on how to JavaScript with different elements on page.  GetElement by Id. component.find.  He can finish in a couple of hours.  60-70% done.
-* Josh: done with autopopulation.  Was able to filter categories.  Did buttons for pass/fail.  Needs to swap labels to editable.  Needs to test event.  Doing onChange functionality within search.
-* Eli: Needs help populating Track name and dereferencing Contact Id.
-* Glory: created an object called timestamp.  There he stores the time stamp.  Got help from Cody to connect Apex to JavaScript.  Still has logic to implement.  Needs to finish connecting JavaScript to Salesforce.  Needs milliseconds in Salesforce.  Still needs pause and other buttons.
-* Eugene: almost everyone got help.  If you need help tell Eugene.  Wants to combine elements together.  Thinks that finished percentages are overestimated.  He thinks functionality is really close to 40% done.  Thinks all will be done by tomorrow.  Wants to know when we'll get the data model.  
-* Harvey says we have till Monday. 
-* Quinn is finished with his batch.  Catching up.  Was told data model coming soon.  Using SLDS should be enough but more styling requirements may come.  App will be used internally only.  Testing will start Thursday.
