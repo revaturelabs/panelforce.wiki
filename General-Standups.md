@@ -91,3 +91,6 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 * Eugene: almost everyone got help.  If you need help tell Eugene.  Wants to combine elements together.  Thinks that finished percentages are overestimated.  He thinks functionality is really close to 40% done.  Thinks all will be done by tomorrow.  Wants to know when we'll get the data model.  
 * Harvey says we have till Monday. 
 * Quinn is finished with his batch.  Catching up.  Was told data model coming soon.  Using SLDS should be enough but more styling requirements may come.  App will be used internally only.  Testing will start Thursday.
+
+**## 6/20**
+
