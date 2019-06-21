@@ -94,3 +94,19 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 
 **## 6/20**
 
+**## 6/21**
+
+* Quinn: It's done when someone can access that feature.  Agile specifies that not everything has to be done in order to see a finished feature.  When planning the project features should be planned in groups (let's say 3 or 4 features) and get those done.  Waterfall designs all the features then the team works on everything and after 3 weeks it's not done and everyone would have the same reason for it not being finished.  Meeting the deliverable is most important.  Getting features working is important.
+* Eugene: Some features can't be seen until other features are accessible.  Components require other components to work.  Merging github took longer than expected and we hope to show an initial product before lunch.
+
+* Parth: Added buttons.  It keeps track of total score which changes.  Alert so score doesn't go over.  Needs to call handler and needs help with that. 70% done.
+* James:  Set up events regarding categories. 80-90% done.
+* Dwayne: Completed all functionality.
+* Cody:  90-99% done.  Finished by getting stuff on github.  Helped Caleb.  Today he'll help people too.
+* Caleb: 90% done.  Pull from github master.  Had conflicting changes.  Found a solution.
+* Josh: Comments on categories will pop up.  You don't need a button for that.  Has an issue with dynamically created components.  Hides comments on blur.  Event is hooked but needs firing.
+* Glory: Was pretty much done yesterday.  All buttons work.  Was able to start time stamp in Salesforce.  Has to implement a validation rule.  Wants a Salesforce type pop up.  Doesn't want Javascript pop up (ugly).  Everything else functioning.
+* Eli: 80% done.  Problem with deploying manifest.
+* Eugene: helped a bunch of people.  Making the demo for before lunch.
+
+
