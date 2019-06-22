@@ -106,7 +106,7 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 * Caleb: 90% done.  Pull from github master.  Had conflicting changes.  Found a solution.
 * Josh: Comments on categories will pop up.  You don't need a button for that.  Has an issue with dynamically created components.  Hides comments on blur.  Event is hooked but needs firing.
 * Glory: Was pretty much done yesterday.  All buttons work.  Was able to start time stamp in Salesforce.  Has to implement a validation rule.  Wants a Salesforce type pop up.  Doesn't want Javascript pop up (ugly).  Everything else functioning.
-* Eli: 80% done.  Problem with deploying manifest.
+* Eli: 80% done.  Getting help from Cody.  Challenge was implementing 'start'.
 * Eugene: helped a bunch of people.  Making the demo for before lunch.
 
 
