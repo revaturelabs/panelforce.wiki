@@ -52,4 +52,7 @@ spent three days on planning.
 
 Add-ons like 'Time-stamp' (not recording time) should be doable.
 
+Official data model received from Client and distributed via GitHub.
 
+GitHub repository setup alongside SFDX Unlocked package.  GitHub repo contains all code and developers are
+using master checkouts in their own branches so that all branches contain a complete set of code.
