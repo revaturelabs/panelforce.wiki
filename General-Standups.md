@@ -112,3 +112,16 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 **## 6/24**
 
 Prestandup: Kanban needs update.  
+
+* Eugene: most of everything was done over the weekend.  The remaining is admin tasks.  Wants to know what is left.
+* Parth: Did scoring matrix.  Needs to save changes to database.  Will take an hour or so.
+* James:  Is pretty much done.
+* Cody: Visual changes perhaps otherwise done.
+* Caleb: Wants to test his component.  Takes assessment Id and pass it to Cody.
+* Josh: Functionality was done.  When we transitioned to using an event the event wasn't working properly.  Rerendering was a problem.  Still needs to be done.
+* Glory: Was done with functionality but transitioning to work with events was a problem.  Not able to handle the event.  Same issue as Josh.
+* Dwayne: CSS could use work.  Not having event issues.  
+* Eli: Done.  Added functionality over the weekend was creation of Assessment record and Assessment Line Items.
+
+Demo: by Eugene.  Additional functionality discussed.  Quinn: "good work".
+
