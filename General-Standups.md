@@ -109,4 +109,6 @@ Development has not yet started.  Issues moved from Ideas to Backlog.
 * Eli: 80% done.  Getting help from Cody.  Challenge was implementing 'start'.
 * Eugene: helped a bunch of people.  Making the demo for before lunch.
 
+**## 6/24**
 
+Prestandup: Kanban needs update.  
