@@ -125,3 +125,19 @@ Prestandup: Kanban needs update.
 
 Demo: by Eugene.  Additional functionality discussed.  Quinn: "good work".
 
+
+**## 6/25**
+
+* Eugene: Finished some more functionality and no visualization.  Today we work on presentation lead by Parth.  Eugene, Caleb and Josh will work on the project.  Presentation will entail narrative.  Everyone should pull from master today (GitHub) to get the latest changes.  Yesterday minor things fixed.
+* Parth: Worked on scoring.  It's done.  On a scale he scores his component a 7.
+* James: Scores his component 8 or 9.
+* Dwayne: Couldn't figure out a simple problem which he fixed in the end.  Scores 8 because he think there's potential improvement.
+* Cody: Weekly emails to CTO (Monday at 8am).  Was one of the first to finish his component.  Spent time helping others with their components.
+* Caleb: Worked on previous panels in the panel view.  Testing it today to make sure functionality of buttons works.
+* Josh: Functionality is done.  Helped Eugene regarding events.  Rendering was updated.  Scores his component a 9.
+* Glory: Was waiting for Eugene and Josh regarding events.  When he got those he was able to work on his buttons.  Interviewed.
+* Eli: Interviewed.  Scores his component  7-8 thanks to help from Eugene.
+* Eugene: Helped Parth and Glory.  Finished the component yesterday.  There's now more functionality like switching between categories.  In hind site the functionality was intuitive.  Made GitHub updates.  Demo is ready.
+
+* Demo (by Eugene)
+Functionality discussed including Timestamp.  Mr. Donnelly asked additional questions also regarding functionality.
