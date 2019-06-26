@@ -141,3 +141,8 @@ Demo: by Eugene.  Additional functionality discussed.  Quinn: "good work".
 
 * Demo (by Eugene)
 Functionality discussed including Timestamp.  Mr. Donnelly asked additional questions also regarding functionality.
+
+**## 6/26**
+
+* Harvey: visualization still needs to be done.  Eugene: will be done today.  Testing needs to be done.  Prepare presentation.  Polish up Project 3 while in Staging.  Focus on testing.  For presentation: mention the business logic and that using PanelForce will provide better feedback and more analysis of the process, ease of process, narrative with functionality.  Login narratively and analyze information as the end-user.
+* Eugene: Everyone works on presentation.  Eugene working with Caleb on last thing.  Presentation design changed.  Parth leads the presentation.  Presentation is about PanelForce not about each person and the component they did.
