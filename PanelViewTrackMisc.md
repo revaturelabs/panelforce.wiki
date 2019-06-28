@@ -41,12 +41,12 @@ Good Soft Skills -
 ***
 
 ### **6. Recording Type**
-Audio - Audio was used to record this panel.
+Audio - Audio was used to record this panel. <br />
 Video - Video was used to record this panel.
 ***
 
 ### **7. Recording Consent**
-Yes - I had consent to record this panel.
+Yes - I had consent to record this panel. <br />
 No - I did not have consent to record this panel.
 ***
 
@@ -63,15 +63,15 @@ The duration of the interview. This data comes from another component. Time star
 ***
 
 ### **11. Interview Mode**
-Google Meet - This panel was conducted using Google Meet.
+Google Meet - This panel was conducted using Google Meet. <br />
 CISCO Webex - This panel was conducted using CISCO Webex.
 ***
 
 ### **12. Internet Connectivity**
-Excellent - Internet connection was perfect with no lag or interference at all.
-Good - Internet connection was almost perfect with minimal lag or interference. 
-Fair - Internet connection was okay with moderate lag or interference. The lag or interference did not affect the accuracy or goal of panel.
-Poor - Internet connection had lag or interference that made conducting panel difficult. It was hard to work with.
+Excellent - Internet connection was perfect with no lag or interference at all. <br />
+Good - Internet connection was almost perfect with minimal lag or interference.  <br />
+Fair - Internet connection was okay with moderate lag or interference. The lag or interference did not affect the accuracy or goal of panel. <br />
+Poor - Internet connection had lag or interference that made conducting panel difficult. It was hard to work with. <br />
 Bad - Internet connection was unstable and panel could not be conducted. Panel was conducted by phone. 
 ***
 
