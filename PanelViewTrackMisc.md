@@ -1,7 +1,6 @@
 PanelViewTrackMisc.cmp
 
 # **Contents:**
-
 ### **1. Total Score**
 ### **2. Result**
 ### **3. Soft Skills**
@@ -16,55 +15,70 @@ PanelViewTrackMisc.cmp
 ### **12. Internet Connectivity**
 ### **13. Recording Link URL**
 ### **14. Panel History**
+***
 
-**1. Total Score**
+### **1. Total Score**
 Displays the total score of the current panel. The total score still needs to be passed in by the previous component.
+***
 
-**2. Result**
+### **2. Result**
 Marks that the person passed panel overall.
+***
 
-**3. Soft Skills**
+### **3. Soft Skills**
 Marks that the person passed soft skills.
+***
 
-**4. Overall Feedback**
+### **4. Overall Feedback**
 Takes feedback for the overall panel. Not for just a specific category.
+***
 
-**5. Type of Associate**
+### **5. Type of Associate**
 Bad Technical Skills -
 Bad Soft Skills -
 Good Technical Skills -
 Good Soft Skills - 
+***
 
-**6. Recording Type**
-Audio -
-Video - 
+### **6. Recording Type**
+Audio - Audio was used to record this panel.
+Video - Video was used to record this panel.
+***
 
-**7. Recording Consent**
-Yes -
-No -
+### **7. Recording Consent**
+Yes - I had consent to record this panel.
+No - I did not have consent to record this panel.
+***
 
-**8. Interview Date**
+### **8. Interview Date**
 The date of the interview. This data comes from another component. InterviewInitial date field.
+***
 
-**9. Interview Time**
+### **9. Interview Time**
 The start time of the interview. This data comes from another component. Interview Initial start button. 
+***
 
-**10. Interview Duration**
+### **10. Interview Duration**
 The duration of the interview. This data comes from another component. Time starts when panelist clicks start on interview initial. Time continues until panelist clicks check mark on interview main. This duration needs to be sent to this component to display here.
+***
 
-**11. Interview Mode**
-Google Meet -
-CISCO Webex
+### **11. Interview Mode**
+Google Meet - This panel was conducted using Google Meet.
+CISCO Webex - This panel was conducted using CISCO Webex.
+***
 
-**12. Internet Connectivity**
-Excellent
-Good
-Fair
-Poor
-Bad
+### **12. Internet Connectivity**
+Excellent - Internet connection was perfect with no lag or interference at all.
+Good - Internet connection was almost perfect with minimal lag or interference. 
+Fair - Internet connection was okay with moderate lag or interference. The lag or interference did not affect the accuracy or goal of panel.
+Poor - Internet connection had lag or interference that made conducting panel difficult. It was hard to work with.
+Bad - Internet connection was unstable and panel could not be conducted. Panel was conducted by phone. 
+***
 
-**13. Recording Link URL**
+### **13. Recording Link URL**
 This is where the external panel recording link will go. Each panel will be recorded and saved externally. the URL to the recording should be entered here. 
+***
 
-**14. Panel History**
+### **14. Panel History**
 This area shows panels related the current person being paneled. Relevant information is displayed in the table. It would be nice if there were hyperlinks that opened a new tab to the panel if necessary. This table is based on this trailhead example: [Display records on lightning component](https://trailhead.salesforce.com/en/content/learn/projects/slds-lightning-components-workshop/slds-lc-4).
+***
