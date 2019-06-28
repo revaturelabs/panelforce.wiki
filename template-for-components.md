@@ -1,26 +1,26 @@
 **## Lightning Component** 
 <p>
-     * Name: 
-     * Description:
-     * Fields:
-          1. 
-          2. 
-          3. 
-          4. 
-     * Buttons:
-          1. 
-          2. 
+     * Name: <br>
+     * Description: <br>
+     * Fields: <br>
+          1. <br>
+          2. <br>
+          3. <br>
+          4. <br>
+     * Buttons: <br>
+          1. <br>
+          2. <br>
 **## JavaScript Controller**
 <p>
-     * Name: 
-     * Description: 
+     * Name: <br>
+     * Description: <br>
 **## Apex Controller**
 <p>
-     * Name: 
-     * Description: 
+     * Name: <br>
+     * Description: <br>
 **## Apex Test**
 <p>
-     * Name: 
-     * Description: 
+     * Name: <br>
+     * Description: <br>
 
 **## Other documentation**
