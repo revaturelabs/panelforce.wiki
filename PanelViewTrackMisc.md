@@ -34,10 +34,10 @@ Takes feedback for the overall panel. Not for just a specific category.
 ***
 
 ### **5. Type of Associate**
-**Bad Technical Skills** -
-**Bad Soft Skills** -
-**Good Technical Skills** -
-**Good Soft Skills** - 
+**Bad Technical Skills** - Below average technical skills.<br />
+**Bad Soft Skills** - Below average soft skills.<br />
+**Good Technical Skills** - At or above average technical skills.<br />
+**Good Soft Skills** - At of above average soft skills.
 ***
 
 ### **6. Recording Type**
