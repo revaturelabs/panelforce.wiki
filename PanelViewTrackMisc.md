@@ -1,20 +1,20 @@
 PanelViewTrackMisc.cmp
 
-# **Contents:**
-### **1. Total Score**
-### **2. Result**
-### **3. Soft Skills**
-### **4. Overall Feedback**
-### **5. Type of Associate**
-### **6. Recording Type**
-### **7. Recording Consent**
-### **8. Interview Date**
-### **9. Interview Time**
-### **10. Interview Duration**
-### **11. Interview Mode**
-### **12. Internet Connectivity**
-### **13. Recording Link URL**
-### **14. Panel History**
+# **Contents:** <br />
+**1. Total Score** <br />
+**2. Result** <br />
+**3. Soft Skills** <br />
+**4. Overall Feedback** <br />
+**5. Type of Associate** <br />
+**6. Recording Type** <br />
+**7. Recording Consent** <br />
+**8. Interview Date** <br />
+**9. Interview Time** <br />
+**10. Interview Duration** <br />
+**11. Interview Mode** <br />
+**12. Internet Connectivity** <br />
+**13. Recording Link URL** <br />
+**14. Panel History** <br />
 ***
 
 ### **1. Total Score**
