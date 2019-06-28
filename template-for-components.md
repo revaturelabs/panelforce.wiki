@@ -1,5 +1,5 @@
-**## Lightning Component** 
 <p>
+**## Lightning Component** 
      * Name: <br>
      * Description: <br>
      * Fields: <br>
@@ -10,17 +10,18 @@
      * Buttons: <br>
           1. <br>
           2. <br>
+<p>
 **## JavaScript Controller**
-<p>
      * Name: <br>
      * Description: <br>
+<p>
 **## Apex Controller**
-<p>
      * Name: <br>
      * Description: <br>
-**## Apex Test**
 <p>
+**## Apex Test**
      * Name: <br>
      * Description: <br>
 
+<p>
 **## Other documentation**
