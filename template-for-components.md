@@ -1,22 +1,22 @@
 **## Lightning Component** 
-     Name: 
-     Description:
-     Fields:
+     * Name: 
+     * Description:
+     * Fields:
           1. 
           2. 
           3. 
           4. 
-     Buttons:
+     * Buttons:
           1. 
           2. 
 **## JavaScript Controller**
-     Name: 
-     Description: 
+     * Name: 
+     * Description: 
 **## Apex Controller**
-     Name: 
-     Description: 
+     * Name: 
+     * Description: 
 **## Apex Test**
-     Name: 
-     Description: 
+     * Name: 
+     * Description: 
 
 **## Other documentation**
