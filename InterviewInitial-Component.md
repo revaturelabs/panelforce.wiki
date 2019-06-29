@@ -10,17 +10,17 @@
           1. cancel : cancels.
           2. start : creates an Assessment record, Assessment Line Item record and opens interview window.
 <br>
-**## JavaScript Controller** <br>
+**## <h2>JavaScript Controller</h2>** <br>
      **Name**: InterviewInitiallController <br>
      **Description**: Contains events for the above mentioned buttons. <br>
 <br>
-**## Apex Controller** <br>
+**## <h2>Apex Controller</h2>** <br>
      **Name**: TrackController <br>
      **Description**: Used to SOQL query for Contact and Track.  Also used to create Assessment and Assessment Line Item. <br>
 <br>
-**## Apex Test** <br>
+**## <h2>Apex Test</h2>** <br>
      **Name**: testTrackController <br>
      **Description**: Creates test data for TrackController. <br>
 <br>
-**## Other documentation** <br>
+**## <h2>Other documentation</h2>** <br>
 * Auradoc <br>
