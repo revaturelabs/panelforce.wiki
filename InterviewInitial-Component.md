@@ -1,4 +1,4 @@
-**## Lightning Component** <br>
+**## <h2>Lightning Component</h2>** <br>
      **Name**: InterviewInitial <br>
      **Description**: Initial window after clicking 'conduct interview' on the Contact detail page.<br>
      **Fields**:<br>
