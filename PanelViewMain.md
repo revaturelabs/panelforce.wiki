@@ -23,8 +23,16 @@ The javascript controller that provides the functionality of this user interface
 ### Name: 
 PanelCategories.cls
 ### Description: 
+Saves the panel that was just finished as well as retrieves the track and number of assessments that the candidate has taken.
+### Methods
+1. **saveAssessment**: This saves the current panel and related panel categories.
+2. **getTrack**: This retrieves the correlated track of the current panel.
+3. **getNumberofTries**: This retrieves the number of tries that a candidate has taken to pass a given panel.
 ## Apex Test
 ### Name: 
 PanelCategoriesTest.cls
 ### Description: 
+Tests the panel categories class utilizing test single.
+### Test Methods
+1. **pTest**: Calls the getTrack and getNumberofTries methods of the PanelCategories class and passes a candidates id to them. It also calls the saveAssessment method and passes created panel categories and assessment to it. The tests are verified with assertEquals method evocations.
 ## Other documentation
