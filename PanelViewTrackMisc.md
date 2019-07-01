@@ -1,4 +1,4 @@
-PanelViewTrackMisc.cmp
+PanelViewTrackMisc
 
 # **Contents:** <br />
 **1. Total Score** <br />
@@ -15,6 +15,7 @@ PanelViewTrackMisc.cmp
 **12. Internet Connectivity** <br />
 **13. Recording Link URL** <br />
 **14. Panel History** <br />
+**15. Important Notes** <br />
 ***
 
 ### **1. Total Score**
@@ -81,4 +82,31 @@ This is where the external panel recording link will go. Each panel will be reco
 
 ### **14. Panel History**
 This area shows panels related the current person being paneled. Relevant information is displayed in the table. It would be nice if there were hyperlinks that opened a new tab to the panel if necessary. This table is based on this trailhead example: [Display records on lightning component](https://trailhead.salesforce.com/en/content/learn/projects/slds-lightning-components-workshop/slds-lc-4).
+This will show blank lines when the fields have no values stored in them. 
 ***
+
+### **15. IMPORTANT NOTES**
+***
+Component
+This component takes input and displays input from another component. All the input gathered from this component is saved to aura attributes listed at the top of the PanelViewTrackMisc.cmp file. The events are registered under the attributes where the comment says   <!-- Events -->. Handlers are under the  <!-- Handlers --> comment.
+***
+
+JSController
+The init function runs on initialization of the component. c.fetchAssessments calls the Apex Controller method in PanelViewTrackMiscController. This method queries for assessments related to the current contact.
+The JS controller also includes the logic for the pass and fail buttons.  
+***
+
+After the buttons is a function named handleAssessment. This function handles the assessment that is being passed to us from another component. The component passing this assessment to us, passes it as a PH_Assessment__c object so we save it as a PH_Assessment__c object in our attributes.
+***
+
+The updateAssessment function uses the PH_Assessment__c that we received from the other component and assigns all our data to its fields. We are assigning each custom field on the custom object PH_Assessment__c a value from our saved attributes by using cmp.get. After our assessment object is created and updated we send it to the PanelViewMain component to be saved since this component has the save button. To send this object to the PanelViewMain component we need to use an event. For this we use the updateAssessmentEvent and set its parameters to our object. Then fire the event. Now our event passes the PH_Assessment__c to the PanelViewMain component to be saved. 
+
+***
+
+The files need to work on this component include: <br />
+PanelViewTrackMisc.cmp <br />
+PanelViewTrackMiscController.js <br />
+PanelViewTrackMisc.css <br />
+PanelViewTrackMiscEvent.evt <br />
+PanelViewTrackMiscController.cls <br />
+PanelViewTrackMiscControllerTest.cls
