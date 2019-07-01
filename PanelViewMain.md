@@ -14,8 +14,8 @@ The final user interface that a panelist sees before concluding the panel.
 PanelViewMainController.js
 ### Description: 
 ### EventListeners:
-1. **updateAssessmentEvent**: This listeners to the event that passes assessment data to be saved.
-2. **updateCategoriesEvent**: This listeners to the event that passes panel category data to be saved.
+1. **updateAssessmentEvent**: This listens to the event that passes assessment data to be saved.
+2. **updateCategoriesEvent**: This listens to the event that passes panel category data to be saved.
 ### Button onClick Actions
 1. **Save**: This allows the calling of the Apex controller to save the current panel and correlating panel categories.
 ## Apex Controller
