@@ -1,5 +1,5 @@
-## PanelViewMain
-### Name: 
+## Lightning Component
+### Name: PanelViewMain
 ### Description: 
 ### Fields: 
 1.  
