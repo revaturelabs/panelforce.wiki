@@ -32,8 +32,8 @@ The third button is the Pause/Start button which allows the interviewer the abil
 # JavaScript Controller
 **Name**: InterviewMainMiscController.js
 
-**Description**:
-This controller holds all the functions used to communicate with the events on the client side.
+**Description**: This controller holds all the functions used to communicate with the events on the client side.
+
 **Functions**:
 * **autoTimer**: This listens to the app state event and is supposed to generate a time stamp at the start of the interview, And take another when the interview is terminated.
 * **terminate**: This terminates the page.
@@ -51,6 +51,7 @@ This controller holds all the functions used to communicate with the events on t
 **Name**: InterviewMainMiscApexController
 
 * **Description**: This handles the Apex logic that interacts with salesforce.
+
 * **Functions**: 
 * **insertTimeStamp**: Inserts the time stamps associated with the PH_Assessment__c ID to salesforce.
 * **totalTimeDiff**: Used to calculate the time difference related to the PH_Assessment__c ID.
