@@ -19,23 +19,24 @@ as well as the finish button.
 InterviewMainController.js
 
 ### Description:
-
+Controller class to handle the changing of categories in the component.
 
 ### Functions:
 * doInit: Initializes the component with default values.
 * appStateChange: Changes the state of the app after pressing the finish button.
 * categoriesSetup: Called when the app state is changed to the InterviewMain. Sets the list of categories.
 * categoriesChange: Called when pressing the forward and back buttons. Changes the current index and category as well as making any changes to the buttons as necessary.
-* indxChange: 
+* indxChange: Called after changing categories through the progress bar. Acts similarly to categoriesChange.
 ## JavaScript Helper
 ### Name:
 InterviewMainHelper.js
 
 ### Description:
-
+Helper class to assist InterviewMainController. 
 
 ### Functions:
-
+* changeEvent: Function to set the current index and categories in the event to send to the child components.
+* buttonChange: Function to update the right button of the component to become the finish or forward button depending on if the forward or back button was pressed.
 ## Style
 ### Name:
 InterviewMain.css
