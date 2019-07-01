@@ -97,7 +97,7 @@ The JS controller also includes the logic for the pass and fail buttons.
 
 <br />
 
-After the buttons is a function named handleAssessment. This function handles the assessment that is being passed to us from another component. The component passing this assessment to us, passes it as a PH_Assessment__c object so we save it as a PH_Assessment__c object in our attributes.
+After the buttons is a function named handleAssessment. This function handles the assessment that is being passed to us from another component. The component passing this assessment to us, passes it as a PH_Assessment__c object so we save it as a PH_Assessment__c object in our attribute.
 
 <br />
 
