@@ -13,7 +13,7 @@ as well as the finish button.
 ### Buttons:
 * Back Button: Changes the current category by decrementing the current index. The button is disabled if the index is 0. 
 * Forward Button: Changes the current category by incrementing the current index. The button is changed to the finish button if the current index is at the end of the categories list.
-* Finish Button: Fires the event to end the interview and sends the results to Panel View component.
+* Finish Button: Fires the event to end the interview and sends the results to Panel View component. This replaces the forward button if the current index is at the end of the categories list.
 ## JavaScript Controller
 ### Name:
 InterviewMainController.js
