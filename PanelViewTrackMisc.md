@@ -86,12 +86,12 @@ This will show blank lines when the fields have no values stored in them.
 ***
 
 ### **15. IMPORTANT NOTES**
-Component
-This component takes input and displays input from another component. All the input gathered from this component is saved to aura attributes listed at the top of the PanelViewTrackMisc.cmp file. The events are registered under the attributes where the comment says   <!-- Events -->. Handlers are under the  <!-- Handlers --> comment.
+### Component
+This component takes input and displays input from another component. All the input gathered from this component is saved to aura attributes listed at the top of the PanelViewTrackMisc.cmp file. The events are registered under the attributes where the comment says "Events". Handlers are under the "Handlers" comment.
 
 <br />
 
-JSController
+### JSController
 The init function runs on initialization of the component. c.fetchAssessments calls the Apex Controller method in PanelViewTrackMiscController. This method queries for assessments related to the current contact.
 The JS controller also includes the logic for the pass and fail buttons.  
 
