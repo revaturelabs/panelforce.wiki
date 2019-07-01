@@ -13,6 +13,7 @@ The final user interface that a panelist sees before concluding the panel.
 ### Name: 
 PanelViewMainController.js
 ### Description: 
+The javascript controller that provides the functionality of this user interface. It listeners to two events (updateAssessment and updateCategories) as well as saves the panel that was just conducted.
 ### EventListeners:
 1. **updateAssessmentEvent**: This listens to the event that passes assessment data to be saved.
 2. **updateCategoriesEvent**: This listens to the event that passes panel category data to be saved.
