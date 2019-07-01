@@ -1,0 +1,38 @@
+## Lightning Component
+### Name:
+InterviewMain.cmp
+
+### Description:
+The main component for the interview stage of the panel.
+Displays the progress bar, scoring, and rating components as well as buttons to switch between the different categories
+as well as the finish button.
+### Fields:
+Categories: The list of AssessmentLineItems that is given to the child components.
+Current: (Integer) The current index for Categories, also given to child components.
+Category: The current category based on Current. 
+### Buttons:
+Back Button: Changes the current category by decrementing the current index. The button is disabled if the index is 0. 
+## JavaScript Controller
+### Name:
+InterviewMainController.js
+
+### Description:
+
+
+### Functions:
+
+## JavaScript Helper
+### Name:
+InterviewMainHelper.js
+
+### Description:
+
+
+### Functions:
+
+## Style
+### Name:
+InterviewMain.css
+
+### Description:
+Styles the component and list items
