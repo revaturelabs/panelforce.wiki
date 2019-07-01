@@ -3,13 +3,11 @@
 PanelViewMain.cmp
 ### Description: 
 ### Fields: 
-1.  
-2.  
-3.  
-4. 
+1.  **Candidate Name**
+2.  **Number of Tries**
+3.  **Track Name**
 ### Buttons: 
-1. 
-2.
+1. **Save**
 ## JavaScript Controller 
 ### Name: 
 PanelViewMainController.js
