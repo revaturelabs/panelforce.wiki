@@ -50,9 +50,9 @@ The third button is the Pause/Start button which allows the interviewer the abil
 # Apex
 **Name**: InterviewMainMiscApexController
 
-* **Description**: This handles the Apex logic that interacts with salesforce.
+ **Description**: This handles the Apex logic that interacts with salesforce.
 
-* **Functions**: 
+ **Functions**: 
 * **insertTimeStamp**: Inserts the time stamps associated with the PH_Assessment__c ID to salesforce.
 * **totalTimeDiff**: Used to calculate the time difference related to the PH_Assessment__c ID.
 * **updateCategory**: An Assessment Line Item is passed in the parameters and it is updated.
