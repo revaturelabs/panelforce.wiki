@@ -1,5 +1,6 @@
 ## Lightning Component
-### Name: PanelViewMain
+### Name: 
+PanelViewMain.cmp
 ### Description: 
 ### Fields: 
 1.  
