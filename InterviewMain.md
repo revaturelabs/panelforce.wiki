@@ -22,7 +22,11 @@ InterviewMainController.js
 
 
 ### Functions:
-
+* doInit: Initializes the component with default values.
+* appStateChange: Changes the state of the app after pressing the finish button.
+* categoriesSetup: Called when the app state is changed to the InterviewMain. Sets the list of categories.
+* categoriesChange: Called when pressing the forward and back buttons. Changes the current index and category as well as making any changes to the buttons as necessary.
+* indxChange: 
 ## JavaScript Helper
 ### Name:
 InterviewMainHelper.js
