@@ -36,3 +36,17 @@ Tests the panel categories class utilizing test single.
 ### Test Methods
 1. **pTest**: Calls the getTrack and getNumberofTries methods of the PanelCategories class and passes a candidates id to them. It also calls the saveAssessment method and passes created panel categories and assessment to it. The tests are verified with assertEquals method evocations.
 ## Other documentation
+### Utilized the following files.
+* PanelViewMain.cmp
+* PanelViewMain.auradoc
+* PanelViewMain.cmp-meta.xml
+* PanelViewMain.css
+* PanelViewMain.design
+* PanelViewMain.svg
+* PanelViewMainController.js
+* PanelViewMainHelper.js
+* PanelViewMainRenderer.js
+* PanelCategories.cls
+* PanelCategories-meta.xml
+* PanelCategoriesTest.cls
+* PanelCategories-meta.xml
