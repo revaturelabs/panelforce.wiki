@@ -12,11 +12,14 @@ PanelViewMain.cmp
 2.
 ## JavaScript Controller 
 ### Name: 
+PanelViewMainController.js
 ### Description: 
 ## Apex Controller
 ### Name: 
+PanelCategories.cls
 ### Description: 
 ## Apex Test
 ### Name: 
+PanelCategoriesTest.cls
 ### Description: 
 ## Other documentation
