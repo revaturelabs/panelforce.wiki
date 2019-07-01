@@ -7,11 +7,13 @@ The main component for the interview stage of the panel.
 Displays the progress bar, scoring, and rating components as well as buttons to switch between the different categories
 as well as the finish button.
 ### Fields:
-Categories: The list of AssessmentLineItems that is given to the child components.
-Current: (Integer) The current index for Categories, also given to child components.
-Category: The current category based on Current. 
+* Categories: The list of AssessmentLineItems that is given to the child components.
+* Current: (Integer) The current index for Categories, also given to child components.
+* Category: The current category based on Current. 
 ### Buttons:
-Back Button: Changes the current category by decrementing the current index. The button is disabled if the index is 0. 
+* Back Button: Changes the current category by decrementing the current index. The button is disabled if the index is 0. 
+* Forward Button: Changes the current category by incrementing the current index. The button is changed to the finish button if the current index is at the end of the categories list.
+* Finish Button: Fires the event to end the interview and sends the results to Panel View component.
 ## JavaScript Controller
 ### Name:
 InterviewMainController.js
