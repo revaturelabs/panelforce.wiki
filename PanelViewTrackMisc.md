@@ -105,7 +105,7 @@ The updateAssessment function uses the PH_Assessment__c that we received from th
 
 <br />
 
-**The files need to work on this component include:** <br />
+**The files needed to work on this component include:** <br />
 PanelViewTrackMisc.cmp <br />
 PanelViewTrackMiscController.js <br />
 PanelViewTrackMisc.css <br />
