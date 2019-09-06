@@ -9,9 +9,11 @@
 **## JavaScript Controller** 
 * Name: PanelHistoryButtonComponentController
 * Description: Grabs the assessment and contact Id from the component. Calls the helper method which makes a server side call to grab all the failed Assessment Line Items
+
 **## Apex Controller** 
 * Name: Assessment Controller
 * Description: Takes in a PH_Assessment__c and a contact Id. Returns a list of Assessment Line Items that have the status failed
+
 **## Apex Test** 
 * Name: 
 * Description: 
