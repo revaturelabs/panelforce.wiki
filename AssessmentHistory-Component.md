@@ -4,9 +4,9 @@
 
 * Fields:
 1. columns : List-
-2. data : PH_Assessment__c[]-
-3. assessment : PH_Assessment__c-
-4. contactId : Id-
+2. data : PH_Assessment__c[]- list of all the assessment for the contact, this is being passed in from PanelHistoryBox.
+3. assessment : PH_Assessment__c- 
+4. contactId : Id- The id of the contact record page that the current user is on.
 
 **## JavaScript Controller**
 * Name: AssessmentHistoryController
