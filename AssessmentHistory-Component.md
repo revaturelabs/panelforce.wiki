@@ -1,6 +1,6 @@
 **## Lightning Component**
 * Name: AssessmentHistory
-* Description:
+* Description: Displays data table with read-only fields that will show information from the assessments; the attempt, date, panelist, and status. As well as making the attempt clickable to navigate to the assignment it belongs to. 
 
 * Fields:
 1. columns : List-
@@ -10,7 +10,7 @@
 
 **## JavaScript Controller**
 * Name: AssessmentHistoryController
-* Description:
+* Description: 
 
 **## Apex Controller**
 * Name: AssessmentHistoryController
