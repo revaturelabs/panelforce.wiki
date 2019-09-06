@@ -1,0 +1,1 @@
+Server side controller that accepts an contact id and assessment of a panelist as parameters and returns a list of assessment line item fields like panel categories and status for each failed assessment of that panelist.
