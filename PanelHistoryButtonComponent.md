@@ -15,6 +15,7 @@
 * Description: Takes in a PH_Assessment__c and a contact Id. Returns a list of Assessment Line Items that have the status failed
 
 **## Apex Test** 
-* Name: 
-* Description: 
+* Name: Assessment Controller Test
+* Description: A test class for validating that the id passed into the controller is equal to the corresponding assessment line item returned, that the status is failed, and to validate that the contact passed in is the same contact for the assessment. Also tests for negative cases where the status is passed.
+
 **## Other documentation**
