@@ -20,6 +20,8 @@ Panelist__c is prefilled after insert by 2nd query for owner.  Record is updated
 
 // during interview (after started, before ended)
 
+All changes and button clicks saves PH_Assessment__c.
+
 Start button restarts timer.  (Does NOT create new PH_Assessment__c.)
 
 Stop button stops timer, fills in Interview_End_Time__c, and calculates interview duration, updates PH_Assessment__c record.
