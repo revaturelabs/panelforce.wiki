@@ -1,0 +1,2 @@
+Provides a form for each assessment line item where the panelist can enter the actual score on that section, indicate whether the associate needs to repanel on that section, write a comment, and create a timestamp when the associate gets a question wrong. These are what is inside each lightning accordion section.
+  * All fields in the form are saved onblur, ensuring data is not lost
