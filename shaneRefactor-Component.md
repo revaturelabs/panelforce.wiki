@@ -1,0 +1,3 @@
+This component creates AssessmentLineItem__c(s) and associates them with the PH_Assessment__c created in the ConductPanel component. It then calls shaneRefactorPanelCategory component and passes it the list of AssessmentLineItem__c(s) it just created, as well as the Id of the assessment they are associated with.
+  * Apex Controller = CreateAliController
+  * Calls shaneRefactorPanelCategory component
