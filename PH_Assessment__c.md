@@ -24,7 +24,7 @@ All changes and button clicks saves PH_Assessment__c.
 
 PH_Assessment__c autosaves every 5 seconds.
 
-Start button restarts timer.  (Does NOT create new PH_Assessment__c.)
+Start button does NOT do anything.
 
 Stop button stops timer, fills in Interview_End_Time__c, and calculates interview duration, updates PH_Assessment__c record.
 
