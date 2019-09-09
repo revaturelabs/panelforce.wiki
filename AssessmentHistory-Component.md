@@ -14,10 +14,11 @@
 
 **## Apex Controller**
 * Name: AssessmentHistoryController
-* Description:
+* Description: Allows functionality for retrieving a List of Assessments that belong to a particular Contact.
 
 **## Apex Test**
 * Name: AssessmentHistoryControllerTest
-* Description:
+* Description: Allows one to retrieve a Contact known to have Assessments from the database, then tests to see if one can
+* use AssessmentHistoryController to retrieve a List of Assessments from the Contact Id known to have Assessments.
 
 **## Other documentation**
