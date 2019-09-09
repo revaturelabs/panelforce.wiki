@@ -42,5 +42,5 @@ End button still retains function (see above).
 
 Start button does not work. 
 
-Cancel button deletes current PH_Assessment__c record.  (Redirects page to prevent buttons from being pushed.)
+Cancel button STILL ACTIVE and will delete current PH_Assessment__c record.  (Redirects page to prevent buttons from being pushed.)
  
