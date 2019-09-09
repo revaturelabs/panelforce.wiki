@@ -28,10 +28,13 @@ Start button restarts timer.  (Does NOT create new PH_Assessment__c.)
 
 Stop button stops timer, fills in Interview_End_Time__c, and calculates interview duration, updates PH_Assessment__c record.
 
+Cancel button deletes current PH_Assessment__c.  (Redirects page to prevent buttons from being pushed.)
+
 // after interview is ended. 
 
 End button still retains function (see above).
 
-start button does not work. 
+Start button does not work. 
 
+Cancel button deletes current PH_Assessment__c record.  (Redirects page to prevent buttons from being pushed.)
  
