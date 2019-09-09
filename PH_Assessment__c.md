@@ -1,0 +1,33 @@
+PLEASE DELETE VALIDATION RULE for InterviewDuration__c on PH_Assessment__c.
+
+// before interview starts 
+
+Conduct pannel tab starts with empty form.
+
+Start button starts or restarts timer.
+
+Start button creates NEW PH_Assessment__c if AssessmentId is null.
+
+Associate is prefilled from recordID passed to Apex from component.
+
+TrainingTrack__c is prefilled by querying for last PH_TrainingAssignment__c and using relationships to find training track.
+
+Interview_Date__c is prefilled with today.
+
+Interview_Start__c is prefilled with current time.
+
+Panelist__c is prefilled after insert by 2nd query for owner.  Record is updated after Panelist__c is set to owner.
+
+// during interview (after started, before ended)
+
+Start button restarts timer.  (Does NOT create new PH_Assessment__c.)
+
+Stop button stops timer, fills in Interview_End_Time__c, and calculates interview duration, updates PH_Assessment__c record.
+
+// after interview is ended. 
+
+End button still retains function (see above).
+
+start button does not work. 
+
+ 
