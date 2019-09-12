@@ -5,7 +5,7 @@ Provides the layout of the Conduct Panel tab on the Contact record page. Auto-po
 
 
 
-### # ****PLEASE NOTE:  Need to ensure security with isCreatable and isUpdatable.****
+### # ****PLEASE NOTE:  Need to ensure security in Apex with isCreatable and isUpdatable.****
 
 PLEASE DELETE VALIDATION RULE for InterviewDuration__c on PH_Assessment__c.
 
